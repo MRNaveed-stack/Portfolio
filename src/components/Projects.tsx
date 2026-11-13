@@ -3,6 +3,16 @@ import { ArrowUpRight, Github } from 'lucide-react';
 
 const projects = [
     { title: "Performance Management System", description: "Enterprise-level backend with optimized SQL procedures running 15% faster under high load.", stack: ["Go", "PostgreSQL", "JWT Auth", "Docker"], links: { github: "https://github.com/MRNaveed-stack/Performance-Management-System" } },
+    
+    {
+        title: "AI DevOps & Incident Intelligence Platform",
+        description: "Go microservices platform with automated log ingestion, incident correlation, asynchronous processing, and Gemini-powered root-cause analysis.",
+        stack: ["Go", "Python", "FastAPI", "gRPC", "React", "PostgreSQL", "Redis", "Docker", "OCI"],
+        links: {
+            github: "https://github.com/MRNaveed-stack/ai-devops-incident-intelligence"
+        }
+    },
+
     { title: "LinkPulse", description: "Developer-first link-in-bio platform with customizable profiles, real-time click analytics, secure JWT & Google OAuth authentication, and production deployment on AWS ECS Fargate.", stack: ["Go", "Gin", "React", "TypeScript", "PostgreSQL", "Docker", "Terraform", "AWS ECS Fargate", "RDS", "ECR", "ALB", "GitHub Actions"], links: { github: "https://github.com/MRNaveed-stack/LinkPulse" } },
     { title: "Node Secure Backend APIs", description: "Robust authentication system featuring refresh tokens, password resets, and protected CRUD infrastructure.", stack: ["Node.js", "Express", "MongoDB", "Auth Lifecycle"], links: { github: "https://github.com/MRNaveed-stack/node-secure-backend-api" } },
     { title: "Go Multi Warehouse Backend", description: "Production-grade pure Go backend featuring JWT/RBAC, idempotent APIs, Redis, and multi-warehouse inventory. Includes workers and audit logs; deployed on AWS EC2 with Nginx/HTTPS.", stack: ["Go", "PostgreSQL", "Redis", "AWS-EC2"], links: { github: "https://github.com/MRNaveed-stack/go-multi-warehouse-backend" } },
