@@ -19,7 +19,13 @@ const projects = [
     { title: "PyMeet", description: "Real-time communication platform bridging Jitsi and custom Firebase signaling for virtual meetings.", stack: ["Python", "PyQt", "Firebase", "WebRTC"], links: { github: "https://github.com/MRNaveed-stack/PyMeet-" } },
     { title: "Smart Agriculture System", description: "AI-powered farming framework relying on a highly concurrent Go backend for rapid market data integration.", stack: ["Go", "PostgreSQL", "Gemini AI"], links: { github: "https://github.com/MRNaveed-stack/Smart-Agriculture-System" } },
     { title: "InfluenceIQ", description: "Complex influencer matching engine utilizing Gemini AI and robust relational data modeling.", stack: ["Go", "PostgreSQL", "Gemini AI", "Data Architecture"], links: { github: "https://github.com/MRNaveed-stack/InfluenceIQ" } },
-    { title: "E-Commerce Architecture", description: "Full-stack application demonstrating seamless integration between a Node.js backend and React TS client.", stack: ["TypeScript", "Node.js", "PostgreSQL", "React"], links: { demo: "https://my-e-commerce-z5c4.onrender.com/" } }
+    { title: "E-Commerce Architecture", description: "Full-stack application demonstrating seamless integration between a Node.js backend and React TS client.", stack: ["TypeScript", "Node.js", "PostgreSQL", "React"], links: { demo: "https://my-e-commerce-z5c4.onrender.com/" } },
+    {
+    title: "USOP — Unified Security Operations Platform",
+    description: "Linux-focused security operations platform integrating Snort and Suricata for active IDS/IPS detection and blocking, with real-time alert investigation, sensor fleet management, rule management, and AI-assisted reporting. Deployed on AWS; tested with real sensors and traffic.",
+    stack: ["Go", "Linux", "Snort", "Suricata", "AWS", "Network Security"],
+    links: { github: "https://github.com/MRNaveed-stack/snort-web-console" }
+},
 ];
 
 const Projects = () => {
