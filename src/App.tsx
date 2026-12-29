@@ -21,6 +21,8 @@ import {
   FileText,
   Copy,
   Check,
+  Sun,
+  Moon,
 } from "lucide-react";
 import { projects, skills, credentials } from "./portfolio";
 import type { Project, Category } from "./portfolio";
@@ -445,6 +447,20 @@ function App() {
   const [menu, setMenu] = useState(false);
   const [copied, setCopied] = useState(false);
   const [progress, setProgress] = useState(0);
+  const [theme, setTheme] = useState<"dark" | "light">(() =>
+    document.documentElement.dataset.theme === "light" ? "light" : "dark",
+  );
+  useEffect(() => {
+    document.documentElement.dataset.theme = theme;
+    document
+      .querySelector('meta[name="theme-color"]')
+      ?.setAttribute("content", theme === "light" ? "#f4f6ef" : "#10120f");
+    try {
+      localStorage.setItem("naveed-portfolio-theme", theme);
+    } catch {
+      // Storage may be disabled; the theme still works for this visit.
+    }
+  }, [theme]);
   useEffect(() => {
     const update = () => {
       const max = document.documentElement.scrollHeight - window.innerHeight;
@@ -497,9 +513,28 @@ function App() {
               </a>
             ))}
           </nav>
-          <a className="nav-cta" href="#contact">
-            Let's talk <ArrowUpRight size={16} />
-          </a>
+          <div className="nav-actions">
+            <button
+              type="button"
+              className="theme-toggle"
+              aria-label={
+                theme === "dark"
+                  ? "Switch to light mode"
+                  : "Switch to dark mode"
+              }
+              title={
+                theme === "dark"
+                  ? "Switch to light mode"
+                  : "Switch to dark mode"
+              }
+              onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
+            >
+              {theme === "dark" ? <Sun size={19} /> : <Moon size={19} />}
+            </button>
+            <a className="nav-cta" href="#contact">
+              Let's talk <ArrowUpRight size={16} />
+            </a>
+          </div>
           <button
             aria-label={menu ? "Close menu" : "Open menu"}
             aria-expanded={menu}

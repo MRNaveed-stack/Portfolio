@@ -5,6 +5,15 @@
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#10120f" />
+    <script>
+      try {
+        if (localStorage.getItem("naveed-portfolio-theme") === "light") {
+          document.documentElement.dataset.theme = "light";
+          document.querySelector('meta[name="theme-color"]').content =
+            "#f4f6ef";
+        }
+      } catch {}
+    </script>
     <meta
       name="description"
       content="Muhammad Naveed Qasim — backend-first full-stack engineer building reliable applications, cloud infrastructure and defensive cybersecurity tooling."
